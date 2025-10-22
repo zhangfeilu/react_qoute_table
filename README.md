@@ -1,3 +1,13 @@
+POC Demo
+
+demo: <img src="./public/img/react_demo.gif">
+
+viewPage: <img src="./public/img/viewPage.png">
+
+viewExpend: <img src="./public/img/viewExpend.png">
+
+viewEdit: <img src="./public/img/viewEdit.png">
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
